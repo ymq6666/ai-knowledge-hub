@@ -1,0 +1,13 @@
+schema_version: 1
+language: zh-CN
+projects: []
+knowledge_sources: []
+capabilities:
+  read: unverified
+  write: unverified
+  background: unverified
+  model_switch: manual
+preferences:
+  default_mode: fast
+  archive_confirmed_only: true
+  minimize_notifications: true
